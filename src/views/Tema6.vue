@@ -25,9 +25,11 @@
             .col-12.col-xl-9.mt-5.mb-5.ps-3.ps-xl-5
               h5.ps-0.ps-xl-2.mb-2 Planeación estratégica
               p.ps-0.ps-xl-2.mb-0 Lo invitamos a ver el siguiente recurso educativo el cual corresponde a un video que introduce a los fundamentos de la planeación estratégica y permite comprender cómo las decisiones organizacionales orientan el logro de los objetivos institucionales. 
-            .col-sm-auto
-              a.boton.color-acento-botones(href="https://www.youtube.com/watch?v=1yAOUdaaYxc" target="_blank" rel="noopener noreferrer")
-                span ir al recurso
+
+    figure.mb-5
+      .video.mb-2
+        iframe(width="560" height="315" src="https://www.youtube.com/embed/1yAOUdaaYxc" title="Planeación estratégica" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
+      figcaption Video: Planeación estratégica
 
     .row.justify-content-center.align-items-center.mb-0
       .col-12.col-lg-4.mb-4.mb-lg-0(data-aos="zoom-in-right")
@@ -130,10 +132,10 @@
         .tarjeta.tarjeta--fondo-img-07.py-4.px-4.mb-0(data-aos="zoom-in-right")
           .row.justify-content-start.align-items-center.mb-0
             .col-12.col-xl-6.mt-3.mb-3.ps-3.ps-xl-5
-              p.mb-3 Ir al pódcast:
+              p.mb-3 A continuación, se invita a consultar el siguiente pódcast:
               TarjetaAudio.color-secundario.p-3.mb-0(
-                texto="<span style='font-style: normal !important;'>Planeación estratégica organizacional"
-                :audio="require_src('@/assets/curso/podcast/podcast02.mp3')"
+                texto="Planeación estratégica organizacional"
+                :audio="require_src('@/assets/curso/podcast/13410039_CF01_Podcast_02.mp3')"
                 tiempo
               )
       .col-12.col-lg-10.mb-0

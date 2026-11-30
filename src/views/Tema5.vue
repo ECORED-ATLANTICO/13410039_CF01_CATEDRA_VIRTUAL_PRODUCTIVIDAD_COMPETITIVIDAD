@@ -33,8 +33,8 @@
         h5 Figura 5.
         |    Elementos que sustentan el direccionamiento estratégico
       figure.mb-5(data-aos="flip-left")
-        img(src='@/assets/curso/tema5/img_5.svg', class="img-fluid d-none d-lg-block", alt="La figura presenta un esquema radial de los elementos que sustentan el direccionamiento estratégico. En el centro aparece el concepto principal, rodeado por cuatro recuadros conectados mediante líneas de colores. Cada sección contiene un encabezado, un ícono, una fotografía y una breve descripción. Esta organización permite comprender cómo los diferentes elementos se relacionan para orientar decisiones, fortalecer la planificación empresarial, responder a las condiciones del mercado y alcanzar los objetivos organizacionales establecidos.").mb-5
-        img(src='@/assets/curso/tema5/img_6.svg', class="img-fluid d-block d-lg-none", alt="La figura presenta un esquema radial de los elementos que sustentan el direccionamiento estratégico. En el centro aparece el concepto principal, rodeado por cuatro recuadros conectados mediante líneas de colores. Cada sección contiene un encabezado, un ícono, una fotografía y una breve descripción. Esta organización permite comprender cómo los diferentes elementos se relacionan para orientar decisiones, fortalecer la planificación empresarial, responder a las condiciones del mercado y alcanzar los objetivos organizacionales establecidos.").mb-5
+        img(src='@/assets/curso/tema5/img_5.svg', class="img-fluid d-none d-lg-block", alt="La figura presenta un esquema radial de los elementos que sustentan el direccionamiento estratégico. En el centro aparece el concepto principal, rodeado por cuatro recuadros conectados mediante líneas de colores. Cada sección contiene un encabezado, un ícono y una breve descripción. Esta organización permite comprender cómo los diferentes elementos se relacionan para orientar decisiones, fortalecer la planificación empresarial, responder a las condiciones del mercado y alcanzar los objetivos organizacionales establecidos.").mb-5
+        img(src='@/assets/curso/tema5/img_6.svg', class="img-fluid d-block d-lg-none", alt="La figura presenta un esquema radial de los elementos que sustentan el direccionamiento estratégico. En el centro aparece el concepto principal, rodeado por cuatro recuadros conectados mediante líneas de colores. Cada sección contiene un encabezado, un ícono y una breve descripción. Esta organización permite comprender cómo los diferentes elementos se relacionan para orientar decisiones, fortalecer la planificación empresarial, responder a las condiciones del mercado y alcanzar los objetivos organizacionales establecidos.").mb-5
 
     Separador
 
@@ -192,10 +192,10 @@
         .tarjeta.tarjeta--fondo-img-07.py-4.px-4.mb-0(data-aos="zoom-in-right")
           .row.justify-content-start.align-items-center.mb-0
             .col-12.col-xl-6.mt-3.mb-3.ps-3.ps-xl-5
-              p.mb-3 Ir al pódcast:
+              p.mb-3 A continuación, se invita a consultar el siguiente pódcast:
               TarjetaAudio.color-secundario.p-3.mb-0(
-                texto="<span style='font-style: normal !important;'>Direccionamiento estratégico organizacional"
-                :audio="require_src('@/assets/curso/podcast/podcast01.mp3')"
+                texto="Direccionamiento estratégico organizacional"
+                :audio="require_src('@/assets/curso/podcast/13410039_CF01_Podcast_01.mp3')"
                 tiempo
               )
       .col-12.col-lg-10.mb-0

@@ -124,7 +124,7 @@
             figure.p-0.m-0.h-100
               img(src="@/assets/curso/tema2/img_17.png" class="img-fluid w-100 h-100 object-fit-cover").p-0
           .col-12.col-xl-7.p-5
-            p.mb-0 El análisis de la información obtenida durante el diagnóstico facilita la identificación de oportunidades y necesidades presentes en el mercado. este proceso permite reconocer aspectos que pueden contribuir al fortalecimiento de la competitividad de la organización y orientar las acciones de mercadeo hacia aquellos escenarios que ofrecen mayores posibilidades de desarrollo. 
+            p.mb-0 El análisis de la información obtenida durante el diagnóstico facilita la identificación de oportunidades y necesidades presentes en el mercado. Este proceso permite reconocer aspectos que pueden contribuir al fortalecimiento de la competitividad de la organización y orientar las acciones de mercadeo hacia aquellos escenarios que ofrecen mayores posibilidades de desarrollo. 
 
       p.mb-5(data-aos="zoom-in-right") De igual manera, la identificación de necesidades favorece una mejor comprensión del entorno, permitiendo que la organización establezca prioridades acordes con las condiciones observadas y con el direccionamiento estratégico definido.
       

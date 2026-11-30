@@ -22,7 +22,7 @@
     .row.justify-content-center
       .col-lg-12.mb-5.bgs.p-4.brad
         figure
-          img(src="@/assets/curso/sintesis/sintesis.svg", alt="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Mauris eu tincidunt erat. Fusce cursus mauris in nulla egestas vulputate. Phasellus viverra accumsan libero, sed luctus diam maximus euismod. Mauris sem risus, tincidunt vel libero in, lobortis commodo ante. Sed pulvinar luctus orci in rhoncus. Nulla ut dapibus risus, ac tempor est. Donec nulla augue, vehicula quis malesuada vitae, fermentum non nisi. Donec tincidunt nibh a magna bibendum rutrum. ")
+          img(src="@/assets/curso/sintesis/sintesis.svg", alt="La figura presenta la estructura jerárquica que organiza los contenidos relacionados con el componente formativo:  fundamentos estratégicos de mercadeo. Su estructura permite comprender los elementos que intervienen en el análisis del entorno empresarial, la identificación de oportunidades, el conocimiento del mercado y la formulación de estrategias comerciales. Asimismo, muestra la relación entre las capacidades organizacionales, la planeación, la segmentación y los mecanismos que facilitan la participación en el mercado. En conjunto, estos contenidos proporcionan una visión integral para orientar las decisiones empresariales y fortalecer la competitividad.")
       .col-auto
         a.anexo.mb-5(:href="obtenerLink('/downloads/Sintesis.pdf')" target="_blank")
           .anexo__icono

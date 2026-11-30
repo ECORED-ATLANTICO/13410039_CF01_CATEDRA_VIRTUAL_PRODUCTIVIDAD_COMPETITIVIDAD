@@ -194,7 +194,7 @@
         p.mb-0 Los mercados pueden presentar diferentes características según el entorno en el que participan las organizaciones, los productos ofrecidos o las condiciones de intercambio. Reconocer estas diferencias facilita la comprensión del contexto en el que se desarrollan las estrategias de mercadeo y permite interpretar de manera más adecuada la información obtenida durante el diagnóstico. 
 
     p.mb-0(data-aos="zoom-in-right") El conocimiento de los diferentes mercados también favorece la identificación de oportunidades comerciales, ya que permite analizar las condiciones particulares que influyen en el comportamiento de los participantes y en el desarrollo de las actividades organizacionales. 
-    p.mb-5(data-aos="zoom-in-right") Los mercados se clasifican según la naturaleza de sus compradores y su finalidad comercial. Entre los más comunes tenemos
+    p.mb-5(data-aos="zoom-in-right") Los mercados se clasifican según la naturaleza de sus compradores y su finalidad comercial. Entre los más comunes tenemos:
 
     .row.justify-content-center.align-items-stretch.mb-5 
       .col-12.col-lg-9.order-2.order-lg-1.mb-0
@@ -373,8 +373,8 @@
       h5 Figura 2.
       |    Relación entre la demanda y la oferta
     figure.mb-5(data-aos="flip-left")
-      img(src='@/assets/curso/tema3/img_35.svg', class="img-fluid d-none d-lg-block", alt="La figura presenta una comparación entre la demanda y la oferta mediante dos columnas diferenciadas por colores azul y verde. En la parte superior se muestran fotografías de situaciones comerciales reales, mientras que los recuadros inferiores incluyen íconos y descripciones que facilitan la comprensión de ambos conceptos. Esta organización permite reconocer la relación entre las necesidades de los consumidores y la disponibilidad de bienes y servicios, destacando su importancia para analizar el comportamiento del mercado, identificar oportunidades comerciales y orientar decisiones empresariales estratégicas. ").mb-5
-      img(src='@/assets/curso/tema3/img_36.svg', class="img-fluid d-block d-lg-none", alt="La figura presenta una comparación entre la demanda y la oferta mediante dos columnas diferenciadas por colores azul y verde. En la parte superior se muestran fotografías de situaciones comerciales reales, mientras que los recuadros inferiores incluyen íconos y descripciones que facilitan la comprensión de ambos conceptos. Esta organización permite reconocer la relación entre las necesidades de los consumidores y la disponibilidad de bienes y servicios, destacando su importancia para analizar el comportamiento del mercado, identificar oportunidades comerciales y orientar decisiones empresariales estratégicas. ").mb-5
+      img(src='@/assets/curso/tema3/img_35.svg', class="img-fluid d-none d-lg-block", alt="Infografía comparativa entre demanda y oferta. La demanda representa las necesidades del mercado, refleja el comportamiento de los consumidores y orienta el análisis de oportunidades comerciales. La oferta representa los bienes o servicios disponibles en el mercado, refleja la participación de las organizaciones y permite comprender las condiciones de participación en el mercado.").mb-5
+      img(src='@/assets/curso/tema3/img_36.svg', class="img-fluid d-block d-lg-none", alt="Infografía comparativa entre demanda y oferta. La demanda representa las necesidades del mercado, refleja el comportamiento de los consumidores y orienta el análisis de oportunidades comerciales. La oferta representa los bienes o servicios disponibles en el mercado, refleja la participación de las organizaciones y permite comprender las condiciones de participación en el mercado.").mb-5
 
     .subtitulo-destacado.mb-5
       .subtitulo-destacado__fondo
@@ -414,7 +414,7 @@
             figure.p-0.m-0.h-100
               img(src="@/assets/curso/tema3/img_40.png" class="img-fluid w-100 h-100 object-fit-cover").p-0
 
-      p.mb-5(data-aos="zoom-in-right") Para comprender su impacto en el desempeño empresarial, es importante reconocer los principales factores externos y su relación con las condiciones del mercado. La siguiente figura presenta estos elementos y destaca su influencia en el desarrollo de estrategias orientadas al fortalecimiento de la competitividad organizacional.
+      p.mb-5(data-aos="zoom-in-right") Para comprender su impacto en el desempeño empresarial, es importante reconocer los principales factores externos y su relación con las condiciones del mercado. La siguiente información presenta estos elementos y destaca su influencia en el desarrollo de estrategias orientadas al fortalecimiento de la competitividad organizacional.
 
     .row.justify-content-center.align-items-center.mb-5
       .col-8.col-lg-4.mb-4.mb-lg-0
