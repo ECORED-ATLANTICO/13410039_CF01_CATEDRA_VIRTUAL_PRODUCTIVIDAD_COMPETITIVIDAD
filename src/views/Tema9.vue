@@ -25,7 +25,7 @@
               figure
                 img(src="@/assets/curso/tema9/img_3.png", class="img-fluid")  
             .col-12.col-lg-11.mb-0(data-aos="zoom-in-right")
-              p.mb-0 El <em>e-marketing</em> corresponde a la aplicación de medios digitales para apoyar el desarrollo de estrategias de mercadeo dentro de una organización, su utilización permite complementar las acciones orientadas al mercado, favoreciendo la comunicación con los segmentos identificados y el desarrollo de actividades alineadas con los objetivos organizacionales. 
+              p.mb-0 El <em>e-marketing</em> corresponde a la aplicación de medios digitales para apoyar el desarrollo de estrategias de mercadeo dentro de una organización; su utilización permite complementar las acciones orientadas al mercado, favoreciendo la comunicación con los segmentos identificados y el desarrollo de actividades alineadas con los objetivos organizacionales. 
 
     p.mb-0(data-aos="zoom-in-right") Como parte de la planeación estratégica, el <em>e-marketing</em> no constituye una estrategia independiente, sino un recurso que puede apoyar la implementación de las estrategias de mercadeo definidas por la organización de acuerdo con las condiciones del mercado y su direccionamiento estratégico.
 
@@ -54,7 +54,7 @@
                 img(src="@/assets/curso/tema9/img_6.png", class="img-fluid")  
             .col-12.col-lg-11.mb-0(data-aos="zoom-in-right")
               h5.mb-2 Error frecuente
-              p.mb-0 Considerar el <em>e-marketing</em> como un conjunto de acciones aisladas de la planeación estratégica puede dificultar el logro de los objetivos organizacionales, su aplicación debe responder al direccionamiento estratégico y a las estrategias de mercadeo previamente definidas.
+              p.mb-0 Considerar el <em>e-marketing</em> como un conjunto de acciones aisladas de la planeación estratégica puede dificultar el logro de los objetivos organizacionales; su aplicación debe responder al direccionamiento estratégico y a las estrategias de mercadeo previamente definidas.
 
     Separador
 
@@ -91,7 +91,7 @@
           figure
             img(src="@/assets/curso/tema2/img_12.png", class="img-fluid") 
         .col-12.col-lg-11.mb-0(data-aos="zoom-in-right")
-          p.mb-0 El <em>e-marketing</em> aporta al cumplimiento de los objetivos organizacionales cuando las acciones desarrolladas responden al direccionamiento estratégico y a la planeación realizada por la organización, en este sentido, constituye un apoyo para la ejecución de las estrategias de mercadeo y no un sustituto del proceso de planeación, por esta razón, las organizaciones deben integrar el <em>e-marketing</em> dentro de su proceso estratégico, asegurando que su aplicación contribuya al logro de los resultados esperados y fortalezca la relación entre la organización y el mercado.
+          p.mb-0 El <em>e-marketing</em> aporta al cumplimiento de los objetivos organizacionales cuando las acciones desarrolladas responden al direccionamiento estratégico y a la planeación realizada por la organización; en este sentido, constituye un apoyo para la ejecución de las estrategias de mercadeo y no un sustituto del proceso de planeación. Por esta razón, las organizaciones deben integrar el <em>e-marketing</em> dentro de su proceso estratégico, asegurando que su aplicación contribuya al logro de los resultados esperados y fortalezca la relación entre la organización y el mercado.
 
       .row.justify-content-center.align-items-center.mb-5
         .col-12.col-lg-10.mb-0

@@ -28,7 +28,7 @@
       .h2(data-aos="fade-right") 3.1 Ventaja competitiva
     .mb-0 
 
-    p.mb-5(data-aos="zoom-in-right") La ventaja competitiva corresponde al conjunto de características que permiten a una organización diferenciarse dentro del mercado y fortalecer su posición frente a otras empresas, estas características pueden derivarse de la manera en que la organización responde a las condiciones del entorno, orienta sus recursos y desarrolla acciones alineadas con su direccionamiento estratégico. 
+    p.mb-5(data-aos="zoom-in-right") La ventaja competitiva corresponde al conjunto de características que permiten a una organización diferenciarse dentro del mercado y fortalecer su posición frente a otras empresas. Estas características pueden derivarse de la manera en que la organización responde a las condiciones del entorno, orienta sus recursos y desarrolla acciones alineadas con su direccionamiento estratégico. 
 
     .tarjeta.tarjeta--fondo-img-01.py-3.px-4.mb-5(data-aos="zoom-in-right")
       .row.justify-content-center.align-items-center.mb-0
@@ -151,8 +151,8 @@
             .col-7
               figure
                 img(src='@/assets/curso/tema3/img_15.png', class="img-fluid")
-            h3.text-center Dinámico
-            p.mb-0 Presenta cambios permanentes en sus condiciones.
+          h3.text-center Dinámico
+          p.text-center.mb-0 Presenta cambios permanentes en sus condiciones.
 
       .col-12.col-sm-6.col-lg-3.mb-4.mb-lg-0
         .tarjeta.color-acento-contenido-vc.p-4.h-100
@@ -160,8 +160,8 @@
             .col-7
               figure
                 img(src='@/assets/curso/tema3/img_16.png', class="img-fluid")
-            h3.text-center Competitivo
-            p.mb-0 Reúne organizaciones que participan en un mismo entorno comercial.
+          h3.text-center Competitivo
+          p.text-center.mb-0 Reúne organizaciones que participan en un mismo entorno comercial.
 
       .col-12.col-sm-6.col-lg-3.mb-4.mb-sm-0
         .tarjeta.color-acento-contenido-vc.p-4.h-100
@@ -170,7 +170,7 @@
               figure
                 img(src='@/assets/curso/tema3/img_17.png', class="img-fluid")
           h3.text-center Variable
-          p.mb-0 Sus condiciones pueden modificarse según diferentes factores.
+          p.text-center.mb-0 Sus condiciones pueden modificarse según diferentes factores.
 
       .col-12.col-sm-6.col-lg-3
         .tarjeta.color-acento-contenido-vc.p-4.h-100
@@ -178,8 +178,8 @@
             .col-7
               figure
                 img(src='@/assets/curso/tema3/img_18.png', class="img-fluid")
-            h3.text-center Estratégico
-            p.mb-0 Proporciona información para orientar decisiones de mercadeo.
+          h3.text-center Estratégico
+          p.text-center.mb-0 Proporciona información para orientar decisiones de mercadeo.
 
     .subtitulo-destacado.mb-5
       .subtitulo-destacado__fondo
@@ -344,15 +344,15 @@
                 img(src="@/assets/curso/tema3/img_33.png", class="img-fluid")  
             .col-12.col-lg-11.mb-0(data-aos="zoom-in-right")
               h5.mb-2 Error frecuente
-              p.mb-0 Analizar la competencia no consiste en copiar las estrategias desarrolladas por otras organizaciones, su propósito es comprender el entorno competitivo para fundamentar decisiones acordes con las condiciones y objetivos propios de la organización.
+              p.mb-0 Analizar la competencia no consiste en copiar las estrategias desarrolladas por otras organizaciones; su propósito es comprender el entorno competitivo para fundamentar decisiones acordes con las condiciones y objetivos propios de la organización.
       .col-12.col-lg-10.mb-5
         .tarjeta.tarjeta--fondo-img-03.py-4.px-5.mb-0(data-aos="zoom-in-right")
           .row.justify-content-end.align-items-center.mt-2.mb-2
             .col-12.col-xl-9.mt-4.mb-4
               h5.mb-2 Para reflexionar.
-              p.mb-0  ¿Cómo podría afectar la formulación de estrategias de mercadeo una organización que desconoce las condiciones del mercado y el comportamiento de sus competidores?
+              p.mb-0  ¿Cómo podría afectar la formulación de estrategias de mercadeo a una organización que desconoce las condiciones del mercado y el comportamiento de sus competidores?
       .col-12.col-lg-10.mb-0
-        p.mb-0(data-aos="zoom-in-right") El análisis del mercado y de la competencia permite comprender quiénes participan en el entorno comercial y cómo se desarrolla la dinámica competitiva. Sin embargo, para completar el estudio de los factores externos es necesario analizar el comportamiento de la demanda y la oferta, elementos que determinan gran parte de las condiciones del mercado y que serán abordados en el siguiente subtema.
+        p.mb-0(data-aos="zoom-in-right") El análisis del mercado y de la competencia permite comprender quiénes participan en el entorno comercial y cómo se desarrolla la dinámica competitiva. Sin embargo, para completar el estudio de los factores externos, es necesario analizar el comportamiento de la demanda y la oferta, elementos que determinan gran parte de las condiciones del mercado y que serán abordados en el siguiente subtema.
 
     Separador
 
@@ -362,7 +362,7 @@
 
     .row.justify-content-center.align-items-center.mb-5
       .col-12.col-lg-9.order-2.order-lg-1.mb-0
-        p.mb-3(data-aos="zoom-in-right") La demanda representa la cantidad de bienes o servicios que los consumidores requieren en un mercado bajo determinadas condiciones, su análisis permite comprender el comportamiento del mercado e identificar las necesidades que pueden orientar la formulación de estrategias de mercadeo. Desde una perspectiva estratégica, conocer la demanda facilita la interpretación de las condiciones del mercado y contribuye a que las organizaciones orienten sus decisiones hacia aquellos segmentos donde existen mayores oportunidades para el cumplimiento de sus objetivos.
+        p.mb-3(data-aos="zoom-in-right") La demanda representa la cantidad de bienes o servicios que los consumidores requieren en un mercado bajo determinadas condiciones; su análisis permite comprender el comportamiento del mercado e identificar las necesidades que pueden orientar la formulación de estrategias de mercadeo. Desde una perspectiva estratégica, conocer la demanda facilita la interpretación de las condiciones del mercado y contribuye a que las organizaciones orienten sus decisiones hacia aquellos segmentos donde existen mayores oportunidades para el cumplimiento de sus objetivos.
         .tarjeta.tarjeta--fondo-img-01.py-3.px-4.mb-0(data-aos="zoom-in-right")
           p.mb-0 Por otro lado, la oferta corresponde al conjunto de bienes o servicios que las organizaciones ponen a disposición del mercado para atender las necesidades de los consumidores. Su análisis permite comprender las condiciones de participación de las organizaciones y valorar el entorno donde se desarrollan las actividades comerciales. La relación entre la oferta y la demanda constituye un referente para interpretar el comportamiento del mercado y analizar los factores externos que pueden influir en las decisiones estratégicas de la organización.
       .col-6.col-lg-3.order-1.order-lg-2.mb-5.mb-lg-0(data-aos="zoom-in-right")
@@ -386,7 +386,7 @@
         role="img"
       )
       .bloque-texto-g__texto.p-4
-        p.mb-0 El comportamiento de la demanda y la oferta proporciona información relevante para interpretar las condiciones del mercado y comprender cómo estas pueden influir en la formulación de estrategias de mercadeo, su análisis facilita la identificación de oportunidades y fortalece el proceso de toma de decisiones dentro de la organización. Asimismo, el estudio conjunto de ambos elementos permite valorar la dinámica del entorno y reconocer la importancia de fundamentar las decisiones estratégicas en información obtenida mediante el diagnóstico y el análisis de los factores externos.
+        p.mb-0 El comportamiento de la demanda y la oferta proporciona información relevante para interpretar las condiciones del mercado y comprender cómo estas pueden influir en la formulación de estrategias de mercadeo; su análisis facilita la identificación de oportunidades y fortalece el proceso de toma de decisiones dentro de la organización. Asimismo, el estudio conjunto de ambos elementos permite valorar la dinámica del entorno y reconocer la importancia de fundamentar las decisiones estratégicas en información obtenida mediante el diagnóstico y el análisis de los factores externos.
     
     
     .row.justify-content-center.align-items-center.mb-0
@@ -450,7 +450,7 @@
           .row.justify-content-end.align-items-center.mb-0
             .col-12.col-xl-10.mt-4.mb-4.ps-3.ps-xl-5
               h5.mb-2 Reflexión del capítulo.
-              p.mb-0 El entorno presenta oportunidades y desafíos que no siempre pueden ser controlados por la organización, actuar con integridad significa reconocer estas condiciones con objetividad y asumir decisiones responsables frente a ellas, evitando atribuir los resultados únicamente a factores externos. 
+              p.mb-0 El entorno presenta oportunidades y desafíos que no siempre pueden ser controlados por la organización; actuar con integridad significa reconocer estas condiciones con objetividad y asumir decisiones responsables frente a ellas, evitando atribuir los resultados únicamente a factores externos. 
 </template>
 
 <script>

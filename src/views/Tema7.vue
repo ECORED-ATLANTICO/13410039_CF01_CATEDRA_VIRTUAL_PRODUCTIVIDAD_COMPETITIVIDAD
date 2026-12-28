@@ -31,7 +31,7 @@
               figure
                 img(src='@/assets/curso/tema7/img_3.png', class="img-fluid")
           h3.text-center Identificar segmentos
-          p.mb-0 Permite establecer prioridades para la organización.
+          p.text-center.mb-0 Permite establecer prioridades para la organización.
       .col-12.col-sm-6.col-lg-3.mb-4.mb-lg-0
         .tarjeta.color-acento-contenido-vc.p-4.h-100
           .row.justify-content-center.mb-3
@@ -39,7 +39,7 @@
               figure
                 img(src='@/assets/curso/tema7/img_4.png', class="img-fluid")
           h3.text-center Comprender el mercado
-          p.mb-0 Favorece la formulación de estrategias de mercadeo.
+          p.text-center.mb-0 Favorece la formulación de estrategias de mercadeo.
       .col-12.col-sm-6.col-lg-3.mb-4.mb-lg-0
         .tarjeta.color-acento-contenido-vc.p-4.h-100
           .row.justify-content-center.mb-3
@@ -47,7 +47,7 @@
               figure
                 img(src='@/assets/curso/tema7/img_5.png', class="img-fluid")
           h3.text-center Organizar el mercado
-          p.mb-0 Facilita el análisis de grupos con características comunes.
+          p.text-center.mb-0 Facilita el análisis de grupos con características comunes.
       .col-12.col-sm-6.col-lg-3.mb-4.mb-lg-0
         .tarjeta.color-acento-contenido-vc.p-4.h-100
           .row.justify-content-center.mb-3
@@ -55,7 +55,7 @@
               figure
                 img(src='@/assets/curso/tema7/img_6.png', class="img-fluid")
           h3.text-center Apoyar la planeación
-          p.mb-0 Contribuye al logro de los objetivos de mercadeo.
+          p.text-center.mb-0 Contribuye al logro de los objetivos de mercadeo.
 
     Separador
 
@@ -77,7 +77,7 @@
           .row.justify-content-end.align-items-center.mb-0
             .col-12.col-xl-10.mt-4.mb-4.ps-3.ps-xl-4
               h5.mb-2 En contexto.
-              p.mb-0 Una empresa dedicada a la comercialización de artículos deportivos analizó el mercado antes de definir sus estrategias de mercadeo. Durante este proceso identificó que algunos grupos de consumidores presentaban necesidades diferentes, lo que permitió orientar sus acciones hacia aquellos segmentos que ofrecían mayores oportunidades para el cumplimiento de sus objetivos comerciales.
+              p.mb-0 Una empresa dedicada a la comercialización de artículos deportivos analizó el mercado antes de definir sus estrategias de mercadeo. Durante este proceso, identificó que algunos grupos de consumidores presentaban necesidades diferentes, lo que permitió orientar sus acciones hacia aquellos segmentos que ofrecían mayores oportunidades para el cumplimiento de sus objetivos comerciales.
 
     Separador
 
@@ -95,10 +95,10 @@
 
       .row.justify-content-end.align-items-center.mb-5
         .col-12.col-lg-12.mb-0
-          .tarjeta.tarjeta--fondo-img-09.py-4.px-5.mb-0(data-aos="zoom-in-right")
+          .tarjeta.tarjeta--fondo-img-09.py-4.px-3.px-md-5.mb-0(data-aos="zoom-in-right")
             .row.justify-content-end.align-items-center.mb-0
               .col-12.col-xl-9.mt-2.mb-2.p-0
-                SlyderA(tipo="a").tarjeta.tarjeta--blanca.p-4.mb-0
+                SlyderA(tipo="a").tarjeta.tarjeta--blanca.py-4.px-5.mb-0
                   .row.justify-content-center.align-items-center.mb-0
                     .col-12.col-lg-10.mb-0
                       h4.mb-3 Segmentos objetivo
@@ -119,7 +119,7 @@
                 img(src="@/assets/curso/tema7/img_12.png", class="img-fluid")  
             .col-12.col-lg-11.mb-0(data-aos="zoom-in-right")
               h5.mb-2 ¿Sabía que...?
-              p.mb-0 Una organización puede identificar varios segmentos dentro de un mismo mercado; sin embargo, no todos necesariamente se convierten en segmentos objetivo, la selección depende de la relación que cada segmento tenga con los objetivos definidos por la organización.
+              p.mb-0 Una organización puede identificar varios segmentos dentro de un mismo mercado; sin embargo, no todos necesariamente se convierten en segmentos objetivo; la selección depende de la relación que cada segmento tenga con los objetivos definidos por la organización.
 
     Separador
 

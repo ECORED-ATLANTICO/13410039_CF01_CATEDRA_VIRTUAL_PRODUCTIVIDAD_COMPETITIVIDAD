@@ -15,13 +15,13 @@
 
     .row.justify-content-center.align-items-center.mb-0
       .col-12.col-lg-10.mb-5(data-aos="zoom-in-right")
-        p.mb-0 En el ámbito organizacional, la competitividad constituye un proceso permanente de adaptación y mejoramiento, su fortalecimiento depende de la capacidad para interpretar la información del entorno, aprovechar las fortalezas internas y orientar las decisiones de mercadeo de manera coherente con el direccionamiento estratégico de la organización.
+        p.mb-0 En el ámbito organizacional, la competitividad constituye un proceso permanente de adaptación y mejoramiento; su fortalecimiento depende de la capacidad para interpretar la información del entorno, aprovechar las fortalezas internas y orientar las decisiones de mercadeo de manera coherente con el direccionamiento estratégico de la organización.
       .col-12.col-lg-10.mb-0
         .tarjeta.tarjeta--fondo-img-02.py-4.px-4.mb-0(data-aos="zoom-in-right")
           .row.justify-content-end.align-items-center.mb-0
             .col-12.col-xl-10.mt-2.mb-2.ps-3.ps-xl-5
               h5.mb-2 En contexto.
-              p.mb-0 Una empresa dedicada a la producción de alimentos observó que, aunque mantenía la calidad de sus productos, sus ventas comenzaron a disminuir debido al ingreso de nuevos competidores, antes de modificar sus estrategias de mercadeo, decidió analizar las condiciones del mercado y su propia capacidad organizacional, este proceso le permitió identificar oportunidades de mejora para fortalecer su competitividad y orientar sus decisiones de manera más estratégica.
+              p.mb-0 Una empresa dedicada a la producción de alimentos observó que, aunque mantenía la calidad de sus productos, sus ventas comenzaron a disminuir debido al ingreso de nuevos competidores. Antes de modificar sus estrategias de mercadeo, decidió analizar las condiciones del mercado y su propia capacidad organizacional. Este proceso le permitió identificar oportunidades de mejora para fortalecer su competitividad y orientar sus decisiones de manera más estratégica.
 
     Separador
 
@@ -33,7 +33,7 @@
 
       .row.justify-content-center.align-items-center.mb-0
         .col-12.col-lg-9.order-2.order-lg-1.mb-0
-          p.mb-3(data-aos="zoom-in-right") La competitividad permite que las organizaciones comprendan mejor su posición frente al mercado y orienten sus esfuerzos hacia el logro de los objetivos establecidos, su análisis facilita la toma de decisiones estratégicas, al proporcionar elementos que apoyan la definición de acciones acordes con las condiciones del entorno y las capacidades de la organización. 
+          p.mb-3(data-aos="zoom-in-right") La competitividad permite que las organizaciones comprendan mejor su posición frente al mercado y orienten sus esfuerzos hacia el logro de los objetivos establecidos; su análisis facilita la toma de decisiones estratégicas, al proporcionar elementos que apoyan la definición de acciones acordes con las condiciones del entorno y las capacidades de la organización. 
           .row.justify-content-center.align-items-center.mb-3
             .col-2.col-lg-1.mb-4.mb-lg-0.d-none.d-lg-block(data-aos="zoom-in-right")
               figure
@@ -81,7 +81,7 @@
     .tarjeta--bg-img.color-primario.rounded-3.p-0.mb-5.overflow-hidden(data-aos="fade-right")
       .row.justify-content-center.align-items-center.mb-0.h-100
         .col-12.col-xl-7.p-5
-          p.mb-0 El conocimiento del entorno facilita la identificación de oportunidades y contribuye a establecer objetivos acordes con las necesidades del mercado, en este sentido, los objetivos de mercadeo constituyen un referente para orientar las decisiones estratégicas de la organización. Su formulación debe considerar la información obtenida del mercado y la capacidad competitiva de la empresa, favoreciendo la definición de acciones coherentes con el direccionamiento estratégico y los resultados esperados.
+          p.mb-0 El conocimiento del entorno facilita la identificación de oportunidades y contribuye a establecer objetivos acordes con las necesidades del mercado; en este sentido, los objetivos de mercadeo constituyen un referente para orientar las decisiones estratégicas de la organización. Su formulación debe considerar la información obtenida del mercado y la capacidad competitiva de la empresa, favoreciendo la definición de acciones coherentes con el direccionamiento estratégico y los resultados esperados.
         .col-12.col-xl-5.mb-lg-0.mb-3.p-0.align-self-stretch.d-none.d-xl-block
           figure.p-0.m-0.h-100
             img(src="@/assets/curso/tema1/img_12.png" class="img-fluid w-100 h-100 object-fit-cover").p-0

@@ -14,7 +14,7 @@
       .col-12.col-lg-8
         p.mb-4 El diagnóstico del mercado es un proceso de análisis que permite recopilar, organizar e interpretar información sobre las condiciones del entorno en el que participa una organización. Su propósito es proporcionar una visión objetiva del mercado para identificar aspectos que puedan influir en la formulación de estrategias de mercadeo y en el cumplimiento de los objetivos organizacionales. 
         .tarjeta.tarjeta--fondo-img-01.py-4.px-5.mb-0
-          p.mb-0 Más que una recopilación de datos, el diagnóstico constituye un proceso de análisis que facilita la comprensión del comportamiento del mercado y de los elementos que pueden representar oportunidades o situaciones que requieren atención. Por esta razón, se convierte en el punto de partida para la planeación estratégica y la toma de decisiones fundamentadas. A continuación, se explican los elementos que hacen parte del diagnóstico y su aporte a la planeación estratégica
+          p.mb-0 Más que una recopilación de datos, el diagnóstico constituye un proceso de análisis que facilita la comprensión del comportamiento del mercado y de los elementos que pueden representar oportunidades o situaciones que requieren atención. Por esta razón, se convierte en el punto de partida para la planeación estratégica y la toma de decisiones fundamentadas. A continuación, se explican los elementos que hacen parte del diagnóstico y su aporte a la planeación estratégica.
 
     br
     br
@@ -68,7 +68,7 @@
           role="img"
         )
         .bloque-texto-g__texto.p-4
-          p.mb-0 El propósito del diagnóstico del mercado consiste en generar información que apoye la toma de decisiones relacionadas con el mercadeo, al comprender las condiciones del entorno, la organización puede orientar sus acciones hacia aquellos aspectos que favorecen el logro de sus objetivos y fortalecer su capacidad para responder a los cambios del mercado. 
+          p.mb-0 El propósito del diagnóstico del mercado consiste en generar información que apoye la toma de decisiones relacionadas con el mercadeo; al comprender las condiciones del entorno, la organización puede orientar sus acciones hacia aquellos aspectos que favorecen el logro de sus objetivos y fortalecer su capacidad para responder a los cambios del mercado. 
 
     .row.justify-content-center.align-items-center.mb-5
       .col-2.col-lg-1.mb-4.mb-lg-0.d-none.d-lg-block(data-aos="zoom-in-right")
@@ -98,8 +98,8 @@
             figure
               img(src="@/assets/curso/tema2/img_12.png", class="img-fluid")  
           .col-12.col-lg-10.mb-0(data-aos="zoom-in-right")
-            p.mb-0 El diagnóstico del mercado requiere información proveniente de diferentes fuentes que permitan comprender la realidad del entorno y de la organización, estas fuentes aportan datos que, una vez analizados, contribuyen a interpretar las condiciones del mercado y respaldar la formulación de estrategias de mercadeo. 
-        p.mb-3(data-aos="zoom-in-right") La utilidad de una fuente de información no depende únicamente de la cantidad de datos que proporciona, sino de su capacidad para aportar elementos pertinentes al análisis, por ello, la selección de la información debe responder a las necesidades del diagnóstico y a los objetivos que persigue la organización.
+            p.mb-0 El diagnóstico del mercado requiere información proveniente de diferentes fuentes que permitan comprender la realidad del entorno y de la organización. Estas fuentes aportan datos que, una vez analizados, contribuyen a interpretar las condiciones del mercado y respaldar la formulación de estrategias de mercadeo. 
+        p.mb-3(data-aos="zoom-in-right") La utilidad de una fuente de información no depende únicamente de la cantidad de datos que proporciona, sino de su capacidad para aportar elementos pertinentes al análisis; por ello, la selección de la información debe responder a las necesidades del diagnóstico y a los objetivos que persigue la organización.
         .tarjeta.tarjeta--fondo-img-01.py-3.px-5.mb-0(data-aos="zoom-in-right")
           .row.justify-content-center.align-items-center.mb-0
             .col-2.col-lg-2.mb-4.mb-lg-0.d-none.d-lg-block(data-aos="zoom-in-right")
@@ -153,7 +153,7 @@
           .row.justify-content-end.align-items-center.mb-0
             .col-12.col-xl-10.mt-2.mb-2.ps-3.ps-xl-5
               h5.mb-2 Reflexión del capítulo.
-              p.mb-0  La integridad personal invita a valorar los hechos con honestidad, evitando interpretar la información según intereses particulares o expectativas preconcebidas, tomar decisiones fundamentadas en información analizada de manera responsable fortalece tanto el desempeño organizacional como la confianza en los procesos de planeación.
+              p.mb-0  La integridad personal invita a valorar los hechos con honestidad, evitando interpretar la información según intereses particulares o expectativas preconcebidas. Tomar decisiones fundamentadas en información analizada de manera responsable fortalece tanto el desempeño organizacional como la confianza en los procesos de planeación.
 </template>
 
 <script>

@@ -157,7 +157,7 @@
         role="img"
       )
       .bloque-texto-g__texto.p-4
-        p.mb-0 El clima económico corresponde al conjunto de condiciones económicas presentes en el entorno que pueden influir en el comportamiento del mercado y en las decisiones de las organizaciones, su análisis permite comprender cómo estas condiciones inciden en el desarrollo de las estrategias de mercadeo y en el cumplimiento de los objetivos organizacionales. La valoración del clima económico facilita que la organización incorpore información relevante durante la planeación estratégica, fortaleciendo la capacidad para orientar sus acciones de acuerdo con las condiciones identificadas en el mercado.
+        p.mb-0 El clima económico corresponde al conjunto de condiciones económicas presentes en el entorno que pueden influir en el comportamiento del mercado y en las decisiones de las organizaciones; su análisis permite comprender cómo estas condiciones inciden en el desarrollo de las estrategias de mercadeo y en el cumplimiento de los objetivos organizacionales. La valoración del clima económico facilita que la organización incorpore información relevante durante la planeación estratégica, fortaleciendo la capacidad para orientar sus acciones de acuerdo con las condiciones identificadas en el mercado.
 
     .row.justify-content-center.align-items-center.mb-0
       .col-12.col-lg-10.mb-4
@@ -180,7 +180,7 @@
       .bloque-texto-t__img.mb-0
         img(src="@/assets/curso/tema8/img_18.png")
       .bloque-texto-t__texto.col-12.col-lg-10.mb-0
-        p.mb-0 El clima social de los mercados hace referencia a las condiciones sociales presentes en el entorno que pueden influir en el comportamiento del mercado y en la manera como las organizaciones orientan sus estrategias de mercadeo, su análisis permite comprender aspectos que contribuyen a interpretar las necesidades y características de los diferentes segmentos del mercado. Considerar el clima social favorece una mejor comprensión del entorno y fortalece la formulación de estrategias acordes con las condiciones identificadas durante el diagnóstico y la segmentación del mercado.
+        p.mb-0 El clima social de los mercados hace referencia a las condiciones sociales presentes en el entorno que pueden influir en el comportamiento del mercado y en la manera como las organizaciones orientan sus estrategias de mercadeo; su análisis permite comprender aspectos que contribuyen a interpretar las necesidades y características de los diferentes segmentos del mercado. Considerar el clima social favorece una mejor comprensión del entorno y fortalece la formulación de estrategias acordes con las condiciones identificadas durante el diagnóstico y la segmentación del mercado.
 
     .row.justify-content-center.align-items-center.mb-5
       .col-12.col-lg-10.mb-0
@@ -188,7 +188,7 @@
           .row.justify-content-end.align-items-center.mt-3.mb-3
             .col-12.col-xl-10.mt-3.mb-3.ps-3.ps-xl-4
               h5.mb-2 Ejemplo aplicado.
-              p.mb-0 Una organización dedicada a la comercialización de productos para el hogar revisó las condiciones sociales de los mercados donde desarrollaba sus actividades antes de ampliar su cobertura comercial, este análisis le permitió orientar sus acciones hacia aquellos segmentos cuyas características respondían a los objetivos definidos durante su planeación estratégica.
+              p.mb-0 Una organización dedicada a la comercialización de productos para el hogar revisó las condiciones sociales de los mercados donde desarrollaba sus actividades antes de ampliar su cobertura comercial; este análisis le permitió orientar sus acciones hacia aquellos segmentos cuyas características respondían a los objetivos definidos durante su planeación estratégica.
 
     .row.justify-content-center.align-items-center.mb-5
       .col-12.col-lg-10.mb-0

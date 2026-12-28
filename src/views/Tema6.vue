@@ -24,7 +24,7 @@
           .row.justify-content-end.align-items-center.mt-1.mb-1
             .col-12.col-xl-9.mt-5.mb-5.ps-3.ps-xl-5
               h5.ps-0.ps-xl-2.mb-2 Planeación estratégica
-              p.ps-0.ps-xl-2.mb-0 Lo invitamos a ver el siguiente recurso educativo el cual corresponde a un video que introduce a los fundamentos de la planeación estratégica y permite comprender cómo las decisiones organizacionales orientan el logro de los objetivos institucionales. 
+              p.ps-0.ps-xl-2.mb-0 Lo invitamos a ver el siguiente recurso educativo, el cual corresponde a un video que introduce a los fundamentos de la planeación estratégica y permite comprender cómo las decisiones organizacionales orientan el logro de los objetivos institucionales. 
 
     figure.mb-5
       .video.mb-2
@@ -33,7 +33,7 @@
 
     .row.justify-content-center.align-items-center.mb-0
       .col-12.col-lg-4.mb-4.mb-lg-0(data-aos="zoom-in-right")
-        p.mb-0 La planeación estratégica es el proceso mediante el cual la organización organiza y orienta sus acciones para alcanzar los objetivos establecidos en el direccionamiento estratégico, este proceso permite transformar el análisis realizado sobre el entorno y las capacidades internas en decisiones que orientan el desarrollo de las estrategias de mercadeo. La planeación estratégica facilita la coordinación de las acciones organizacionales, favoreciendo que las decisiones respondan a una misma orientación y contribuyan al logro de los resultados esperados.
+        p.mb-0 La planeación estratégica es el proceso mediante el cual la organización organiza y orienta sus acciones para alcanzar los objetivos establecidos en el direccionamiento estratégico. Este proceso permite transformar el análisis realizado sobre el entorno y las capacidades internas en decisiones que orientan el desarrollo de las estrategias de mercadeo. La planeación estratégica facilita la coordinación de las acciones organizacionales, favoreciendo que las decisiones respondan a una misma orientación y contribuyan al logro de los resultados esperados.
       .col-12.col-lg-8.mb-4.mb-lg-0
         .titulo-sexto.color-acento-contenido(data-aos="zoom-in-right")
           h5 Tabla 1.
@@ -143,7 +143,7 @@
           .row.justify-content-end.align-items-center.mb-0
             .col-12.col-xl-10.mt-2.mb-2.ps-3.ps-xl-5
               h5.mb-2 Reflexión del capítulo.
-              p.mb-0 Planear implica decidir anticipadamente las acciones que permitirán alcanzar determinados objetivos, la integridad personal invita a asumir este proceso con responsabilidad, considerando las consecuencias de cada decisión y procurando que las acciones planificadas respondan a criterios de transparencia, compromiso y respeto por los recursos de la organización.
+              p.mb-0 Planear implica decidir anticipadamente las acciones que permitirán alcanzar determinados objetivos; la integridad personal invita a asumir este proceso con responsabilidad, considerando las consecuencias de cada decisión y procurando que las acciones planificadas respondan a criterios de transparencia, compromiso y respeto por los recursos de la organización.
 </template>
 
 <script>

@@ -12,14 +12,14 @@
         figure
           img(src="@/assets/curso/tema4/img_1.png", class="img-fluid")      
       .col-12.col-lg-8
-        p.mb-4 El fortalecimiento de la competitividad no depende únicamente del conocimiento del entorno, las organizaciones también requieren comprender sus propias capacidades para identificar aquellos aspectos que contribuyen al logro de sus objetivos estratégicos y al desarrollo de ventajas competitivas, este proceso corresponde al análisis interno de la empresa. 
+        p.mb-4 El fortalecimiento de la competitividad no depende únicamente del conocimiento del entorno; las organizaciones también requieren comprender sus propias capacidades para identificar aquellos aspectos que contribuyen al logro de sus objetivos estratégicos y al desarrollo de ventajas competitivas. Este proceso corresponde al análisis interno de la empresa. 
         .tarjeta.tarjeta--fondo-img-01.py-3.px-4.mb-0(data-aos="zoom-in-right")
           .row.justify-content-center.align-items-center.mb-0
             .col-2.col-lg-2.mb-4.mb-lg-0.d-none.d-lg-block(data-aos="zoom-in-right")
               figure
                 img(src="@/assets/curso/tema4/img_2.png", class="img-fluid")  
             .col-12.col-lg-10.mb-0(data-aos="zoom-in-right")
-              p.mb-0 En este capítulo se abordarán los elementos internos relacionados con la productividad y la generación de valor para los procesos y los clientes, su comprensión permitirá reconocer cómo las capacidades organizacionales respaldan la formulación de estrategias de mercadeo y contribuyen al fortalecimiento de la competitividad.
+              p.mb-0 En este capítulo se abordarán los elementos internos relacionados con la productividad y la generación de valor para los procesos y los clientes; su comprensión permitirá reconocer cómo las capacidades organizacionales respaldan la formulación de estrategias de mercadeo y contribuyen al fortalecimiento de la competitividad.
 
     Separador
 
@@ -37,7 +37,7 @@
         .bloque-texto-g__texto.p-4
           p.mb-0 El análisis interno de la empresa consiste en el estudio de los elementos propios de la organización que inciden en su desempeño y en el cumplimiento de sus objetivos. Su propósito es identificar las capacidades que fortalecen la competitividad y aquellos aspectos que requieren mejoramiento para responder de manera efectiva a las condiciones del mercado. Este análisis complementa el estudio de los factores externos, ya que permite valorar la capacidad de la organización para aprovechar las oportunidades identificadas en el entorno y orientar sus decisiones de mercadeo de acuerdo con sus recursos y condiciones internas.
 
-      p.mb-5(data-aos="zoom-in-right") La siguiente figura presenta las principales diferencias entre el análisis interno y externo de la empresa, destacando sus características y su contribución al diagnóstico organizacional, como fundamento para fortalecer la competitividad y orientar las decisiones estratégicas de mercadeo
+      p.mb-5(data-aos="zoom-in-right") La siguiente figura presenta las principales diferencias entre el análisis interno y externo de la empresa, destacando sus características y su contribución al diagnóstico organizacional, como fundamento para fortalecer la competitividad y orientar las decisiones estratégicas de mercadeo.
 
     .titulo-sexto.color-acento-contenido.mb-5(data-aos="flip-left")
       h5 Figura 3.
@@ -102,7 +102,7 @@
       .col-12.col-lg-9
         p.mb-4 La productividad y la competitividad mantienen una relación estrecha dentro de la organización. Mientras la productividad refleja la manera en que se aprovechan los recursos para desarrollar las actividades organizacionales, la competitividad representa la capacidad de responder estratégicamente a las condiciones del mercado. Por esta razón, una organización que fortalece su productividad dispone de mejores condiciones para apoyar la formulación de estrategias de mercadeo y contribuir al logro de los objetivos definidos en su direccionamiento estratégico.
         .tarjeta.tarjeta--fondo-img-01.py-3.px-4.mb-0(data-aos="zoom-in-right")
-          p.mb-0 Aunque presentan diferencias en su enfoque y aplicación, ambas permiten fortalecer la gestión empresarial y orientar las estrategias hacia el cumplimiento de los objetivos establecidos. A continuación, se presentan varios aspectos en los cuales la productividad y la competitividad, se complementan:
+          p.mb-0 Aunque presentan diferencias en su enfoque y aplicación, ambas permiten fortalecer la gestión empresarial y orientar las estrategias hacia el cumplimiento de los objetivos establecidos. A continuación, se presentan varios aspectos en los cuales la productividad y la competitividad se complementan:
 
     .titulo-sexto.color-acento-contenido.mb-2(data-aos="flip-left")
       h5 Figura 4.
@@ -146,7 +146,7 @@
         figure
           img(src="@/assets/curso/tema2/img_12.png", class="img-fluid")  
       .col-12.col-lg-11.mb-0(data-aos="zoom-in-right")
-        p.mb-0 La generación de valor en los procesos no depende únicamente de la ejecución de las actividades, sino de la manera en que estas se articulan para responder a las necesidades de la organización, por ello, constituye un elemento relevante dentro del análisis interno y en la identificación de capacidades que favorecen la competitividad.
+        p.mb-0 La generación de valor en los procesos no depende únicamente de la ejecución de las actividades, sino de la manera en que estas se articulan para responder a las necesidades de la organización; por ello, constituye un elemento relevante dentro del análisis interno y en la identificación de capacidades que favorecen la competitividad.
 
     .row.justify-content-center.align-items-center.mb-5
       .col-12.col-lg-10.mb-0
